@@ -46,3 +46,32 @@ Make sure you have Node.js installed on your machine.
    git clone [https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME.git](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME.git)
    cd YOUR_REPOSITORY_NAME
    ```
+2. **Install project dependencies:**
+   ```bash
+   npm install
+   ```
+3. **Boot up the local development build server:**
+   ```bash
+   npm run dev
+   ```
+4. Open your browser and navigate to the local server port displayed in your terminal (usually http://localhost:5173).
+
+### 📐 Component Structure
+
+src/
+├── components/
+│ ├── Card.jsx # UI Containment Shell
+│ ├── ThemeButton.jsx # Dark Mode Toggler & LocalStorage Broker
+│ └── Controls.jsx # Checkbox Array Mapping & Slider Control Panel
+├── StringContext.jsx # Context State Provider Station
+├── App.jsx # Application Bootstrap & Provider Layer
+├── index.css # Tailwind CSS Layer Directives
+└── main.jsx # DOM Virtual Tree Mounter
+
+---
+
+### 💡 Pro-Tip before pushing to GitHub:
+
+Make sure your `.gitignore` file contains `node_modules` so you don't accidently upload hundreds of megabytes of external dependencies to your repository.
+
+Best of luck presenting this project to your internship mentor! It shows a fantastic grasp of production-level React architecture.
