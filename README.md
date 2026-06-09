@@ -57,16 +57,17 @@ Make sure you have Node.js installed on your machine.
 4. Open your browser and navigate to the local server port displayed in your terminal (usually http://localhost:5173).
 
 ### 📐 Component Structure
-
-src/
-├── components/
-│ ├── Card.jsx # UI Containment Shell
-│ ├── ThemeButton.jsx # Dark Mode Toggler & LocalStorage Broker
-│ └── Controls.jsx # Checkbox Array Mapping & Slider Control Panel
-├── StringContext.jsx # Context State Provider Station
-├── App.jsx # Application Bootstrap & Provider Layer
-├── index.css # Tailwind CSS Layer Directives
-└── main.jsx # DOM Virtual Tree Mounter
+   ```bash
+   src/
+   ├── components/
+   │ ├── Card.jsx # UI Containment Shell
+   │ ├── ThemeButton.jsx # Dark Mode Toggler & LocalStorage Broker
+   │ └── Controls.jsx # Checkbox Array Mapping & Slider Control Panel
+   ├── StringContext.jsx # Context State Provider Station
+   ├── App.jsx # Application Bootstrap & Provider Layer
+   ├── index.css # Tailwind CSS Layer Directives
+   └── main.jsx # DOM Virtual Tree Mounter
+   ```
 
 ---
 
