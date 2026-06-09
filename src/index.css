@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+@theme{
+  --font-Inter: "Inter", sans-serif;
+  --font-Mono: "JetBrains Mono", monospace;
+  --color-Midnight-Blue: #121826;
+  --color-Blue: #1F293D;
+  --color-Off-White: #F9FAFB;
+  --color-Gray: #9CA3AF;
+  --color-Green: #10B981;
+}
+
+.slider-thumb{
+  &::-webkit-slider-thumb{
+    @apply appearance-none h-5 w-5 rounded-full bg-Green shadow-md transition-transform hover:scale-150
+  }
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
